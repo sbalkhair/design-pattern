@@ -1,0 +1,16 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const brush_tool_1 = require("./status/brush-tool");
+const canvas_1 = require("./status/canvas");
+const eraser_tool_1 = require("./status/eraser-tool");
+const selection_tool_1 = require("./status/selection-tool");
+const canvas = new canvas_1.Canvas();
+canvas.setCurrentTool(new selection_tool_1.SelectionTool());
+canvas.mouseDown();
+canvas.mouseUp();
+canvas.setCurrentTool(new brush_tool_1.BrushTool());
+canvas.mouseDown();
+canvas.mouseUp();
+canvas.setCurrentTool(new eraser_tool_1.EraserTool());
+canvas.mouseDown();
+canvas.mouseUp();
